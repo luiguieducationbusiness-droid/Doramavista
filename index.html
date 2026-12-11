@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DoramaVista · Encuentra series y novelas asiáticas</title>
+<meta name="description" content="Busca doramas, novelas y series asiáticas virales en TikTok y descubre en qué plataforma verlas completas.">
+<meta name="theme-color" content="#14112A">
+<meta property="og:title" content="DoramaVista">
+<meta property="og:description" content="Encuentra esa serie asiática que viste en TikTok y mira dónde verla completa.">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" aria-label="Ir al inicio"><img src="icons/icon.svg" alt="" width="34" height="34"><span id="bn">DoramaVista</span></a>
+  <nav aria-label="Principal"><a href="#" data-n="home">Inicio</a><a href="#lista" data-n="lista">Mi lista</a><a href="#admin" data-n="admin">Admin</a></nav>
+</header>
+<main>
+<section id="v-home">
+  <div class="hero">
+    <h1>¿Cuál era ese dorama que viste en TikTok?</h1>
+    <form id="sf" role="search"><input id="q" type="search" placeholder="Escribe el título o parte del nombre" aria-label="Buscar series" autocomplete="off"><button>Buscar</button></form>
+    <div id="chips" class="chips" role="group" aria-label="País"></div>
+  </div>
+  <div class="filters"><select id="fg" aria-label="Género"></select><select id="fy" aria-label="Año"></select><select id="fs" aria-label="Ordenar por"><option value="popularity.desc">Más populares</option><option value="vote_average.desc">Mejor valoradas</option><option value="first_air_date.desc">Más recientes</option></select></div>
+  <section id="rowwrap" hidden><h2 id="rowt"></h2><div id="row" class="row"></div></section>
+  <h2 id="gt">Explorar</h2>
+  <div id="grid" class="grid"></div>
+  <p id="msg" role="status"></p>
+  <button id="more" class="btn" hidden>Ver más series</button>
+</section>
+<section id="v-lista" hidden>
+  <h1 class="h1">Mi lista</h1>
+  <div class="tabs" id="tabs"><button data-t="fav" class="chip on">Favoritas</button><button data-t="pend" class="chip">Por ver</button><button data-t="seen" class="chip">Vistas</button></div>
+  <div id="lgrid" class="grid"></div><p id="lmsg"></p>
+</section>
+<section id="v-admin" hidden></section>
+</main>
+<footer>
+  <p>Datos de series: <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a>. Plataformas: <a href="https://www.justwatch.com" target="_blank" rel="noopener">JustWatch</a>. Este producto usa la API de TMDB pero no está avalado ni certificado por TMDB.</p>
+  <p>DoramaVista no aloja videos: enlaza a plataformas y canales oficiales.</p>
+</footer>
+<dialog id="dlg" aria-label="Detalle de la serie"></dialog>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
